@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gênesis House | Boutique de moda, perfumes e acessórios</title>
+<meta name="description" content="Boutique em Luanda com roupa, acessórios, perfumes e calçado. Escolhe e encomenda pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+
+  <!-- SECÇÃO HERO -->
+  <section class="hero" aria-labelledby="hero-titulo">
+    <div class="container hero-grid">
+      <div class="hero-texto">
+        <h1 id="hero-titulo">Peças escolhidas para quem veste com intenção</h1>
+        <p class="lead">Roupa, acessórios, perfumes e calçado numa vitrine simples. Vê, escolhe e fala connosco directamente no WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="btn btn-wa" href="https://wa.me/244900000000" target="_blank" rel="noopener">
+            <span data-icon="whatsapp"></span> Falar no WhatsApp
+          </a>
+          <a class="btn btn-outline" href="produtos.html">Ver Coleção</a>
+        </div>
+      </div>
+      
+      <!-- A IMAGEM À DIREITA -->
+      <div class="hero-media">
+        <img id="hero-img" src="" alt="Destaque Gênesis House" data-nome="Gênesis House" style="transition: opacity 0.5s ease;">
+      </div>
+    </div>
+  </section>
+
+  <!-- SECÇÃO DE DESTAQUES -->
+  <section class="section" aria-labelledby="dest-titulo">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="dest-titulo">Destaques</h2>
+          <p>Uma seleção das peças mais procuradas.</p>
+        </div>
+        <a class="btn btn-outline btn-sm" href="produtos.html">Ver tudo</a>
+      </div>
+      <div class="carousel">
+        <button class="car-btn car-prev" id="car-prev" aria-label="Destaques anteriores">
+          <span data-icon="left"></span>
+        </button>
+        <div class="track" id="carrossel-track" tabindex="0" aria-label="Carrossel de produtos em destaque"></div>
+        <button class="car-btn car-next" id="car-next" aria-label="Próximos destaques">
+          <span data-icon="right"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECÇÃO DE CATEGORIAS -->
+  <section class="section" aria-labelledby="cat-titulo">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="cat-titulo">Explora por categoria</h2>
+        </div>
+      </div>
+      <div class="cat-grid" id="categorias-grid"></div>
+    </div>
+  </section>
+
+  <!-- SECÇÃO SOBRE -->
+  <section class="section" aria-labelledby="sobre-titulo">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80" alt="Peças de roupa penduradas numa arara" data-nome="Sobre a Gênesis House" loading="lazy">
+      <div>
+        <h2 id="sobre-titulo">Uma casa para o teu estilo</h2>
+        <p>A Gênesis House nasceu para oferecer peças de qualidade, com atendimento próximo e preços justos. Cada artigo é escolhido com cuidado, para que te sintas bem e confiante.</p>
+        <a class="btn btn-gold" href="sobre.html">Ler a nossa história</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECÇÃO CTA FINAL -->
+  <section class="section" aria-labelledby="cta-titulo">
+    <div class="container">
+      <div class="cta-final">
+        <h2 id="cta-titulo">Viste algo de que gostaste?</h2>
+        <p>Envia-nos uma mensagem e confirmamos a disponibilidade, os tamanhos e a entrega.</p>
+        <a class="btn btn-wa" href="https://wa.me/244900000000?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener">
+          <span data-icon="whatsapp"></span> Encomendar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<div id="site-footer"></div>
+
+<!-- Scripts -->
+<script src="data/produtos.js"></script>
+<script src="js/main.js"></script>
+<script src="js/produtos.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto | Gênesis House</title>
+<meta name="description" content="Fala com a Gênesis House: formulário, WhatsApp, morada e horário de atendimento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+
+<section class="container page-title"><h1>Contacto</h1><p>Tens dúvidas sobre um produto ou queres fazer uma encomenda? Escreve-nos.</p></section>
+<section class="container" style="padding-bottom:2rem"><div class="contact-grid">
+  <div>
+    <ul class="info-list">
+      <li><span data-icon="pin"></span><span>Luanda, Angola</span></li>
+      <li><span data-icon="phone"></span><span>+244 935 482 193</span></li>
+      <li><span data-icon="mail"></span><span>ola@genesishouse.ao</span></li>
+      <li><span data-icon="clock"></span><span>Segunda a sábado, das 9h às 18h</span></li>
+    </ul>
+    <a class="btn btn-wa" href="https://wa.me/244900000000" target="_blank" rel="noopener"><span data-icon="whatsapp"></span> Falar no WhatsApp</a>
+    <div class="map"><iframe title="Mapa de Luanda" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Luanda,Angola&output=embed"></iframe></div>
+  </div>
+  <form class="form" id="form-contacto" novalidate>
+    <div class="field"><label for="nome">Nome</label><input id="nome" name="nome" type="text" autocomplete="name" required><div class="err" data-err="nome" role="alert"></div></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><div class="err" data-err="email" role="alert"></div></div>
+    <div class="field"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="5" required></textarea><div class="err" data-err="mensagem" role="alert"></div></div>
+    <button class="btn btn-wa" type="submit"><span data-icon="whatsapp"></span> Enviar mensagem</button>
+    <p id="form-ok" aria-live="polite" style="margin:0;color:var(--gold);font-weight:500"></p>
+  </form>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="data/produtos.js"></script>
+<script src="js/main.js"></script>
+<script src="js/produtos.js"></script>
+</body>
+</html>

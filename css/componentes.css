@@ -1,0 +1,94 @@
+/* Gênesis House: componentes */
+.chips-wrap{display:grid;gap:.9rem;margin:1.5rem 0 2rem}
+.chips-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.chips-label{font-weight:600;font-size:.85rem;color:var(--ink2);min-width:84px}
+.chip{padding:.5rem 1.1rem;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font:500 .88rem var(--sans);color:var(--ink);cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--gold);color:var(--gold)}
+.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.search{position:relative;max-width:420px}
+.search input{width:100%;padding:.8rem 1rem .8rem 2.8rem;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font:inherit}
+.search input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,134,11,.18)}
+.search .icon{position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--gold)}
+.results-info{color:var(--ink2);font-size:.9rem;margin-bottom:1rem}
+.empty{text-align:center;padding:3rem 1rem;color:var(--ink2)}
+
+/* Grelha e cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.6rem}
+.card{background:var(--card);border-radius:16px;box-shadow:0 6px 24px rgba(26,26,46,.08);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(26,26,46,.14)}
+.card-img{display:block;overflow:hidden;aspect-ratio:4/5;background:#EFE9DD}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.card-cat{font-size:.8rem;color:var(--gold);font-weight:500;margin:0}
+.card-body h3{margin:0;font-size:1.1rem}
+.card-body h3 a:hover{color:var(--gold)}
+.price{font-weight:600;color:var(--ink);margin:0 0 .6rem}
+.card-body .btn{margin-top:auto}
+
+/* Carrossel */
+.carousel{position:relative}
+.track{display:flex;gap:1.4rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:.5rem .2rem 1.5rem}
+.track::-webkit-scrollbar{display:none}
+.track .card{flex:0 0 calc((100% - 4.2rem)/4);scroll-snap-align:start}
+.car-btn{position:absolute;top:42%;z-index:2;width:46px;height:46px;border-radius:50%;border:0;background:var(--card);color:var(--ink);box-shadow:var(--shadow);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
+.car-btn:hover{background:var(--gold);color:#fff}
+.car-prev{left:-14px}.car-next{right:-14px}
+
+/* Categorias (home) */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.cat-card{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;box-shadow:var(--shadow);display:block;background:#EFE9DD}
+.cat-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cat-card:hover img{transform:scale(1.05)}
+.cat-card span{position:absolute;left:0;right:0;bottom:0;padding:2.5rem 1.2rem 1.1rem;background:linear-gradient(transparent,rgba(26,26,46,.78));color:#fff;font:600 1.3rem var(--serif)}
+
+/* Detalhe do produto */
+.crumb{padding:1.5rem 0 0;font-size:.9rem;color:var(--ink2)}
+.crumb a:hover{color:var(--gold)}
+.detail{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;padding:1.5rem 0}
+.gallery-main{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1/1;background:#EFE9DD}
+.gallery-main img{width:100%;height:100%;object-fit:cover}
+.gallery-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:.8rem}
+.thumb{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;cursor:pointer;aspect-ratio:1/1;background:#EFE9DD;transition:border-color .2s,transform .2s}
+.thumb:hover{border-color:var(--gold);transform:translateY(-3px)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.detail-info .price{font-size:1.6rem;font-family:var(--serif);color:var(--gold)}
+.opt{border:0;padding:0;margin:1.4rem 0}
+.opt legend{font-weight:600;font-size:.9rem;margin-bottom:.6rem;padding:0}
+.opt legend span{font-weight:400;color:var(--ink2)}
+.swatches,.sizes{display:flex;flex-wrap:wrap;gap:.6rem}
+.swatch{width:38px;height:38px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0;box-shadow:inset 0 0 0 3px #fff;transition:transform .2s}
+.swatch:hover{transform:scale(1.1)}
+.swatch[aria-checked="true"]{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:2px}
+.size{min-width:48px;padding:.5rem .9rem;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font:500 .9rem var(--sans);cursor:pointer;transition:all .2s}
+.size:hover{border-color:var(--gold)}
+.size[aria-checked="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.detail-info .btn{margin-top:.6rem}
+
+/* Botões flutuantes */
+.fab-wrap{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.fab{width:56px;height:56px;border-radius:50%;border:0;display:grid;place-items:center;color:#fff;cursor:pointer;box-shadow:0 8px 22px rgba(26,26,46,.25);position:relative}
+.fab .icon{width:28px;height:28px}
+.fab-wa{background:var(--wa);animation:pulse 2.2s infinite}
+.fab-wa::after{content:"Falar connosco";position:absolute;right:68px;top:50%;transform:translateY(-50%);background:var(--ink);color:#fff;font:500 .8rem var(--sans);padding:.4rem .8rem;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.fab-wa:hover::after,.fab-wa:focus-visible::after{opacity:1}
+.fab-top{width:46px;height:46px;background:var(--ink);opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s}
+.fab-top.show{opacity:1;visibility:visible;transform:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+@media(max-width:1000px){.track .card{flex-basis:calc((100% - 2.8rem)/3)}.cat-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){.detail{grid-template-columns:1fr}.track .card{flex-basis:calc((100% - 1.4rem)/2)}.car-prev{left:-6px}.car-next{right:-6px}}
+@media(max-width:520px){.track .card{flex-basis:82%}.chips-label{width:100%}}
+/* Carrossel do Hero */
+#hero-carousel-wrap {
+  position: relative;
+  border-radius: var(--r);
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  box-shadow: var(--shadow);
+}
+#hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
