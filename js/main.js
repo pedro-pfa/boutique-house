@@ -37,7 +37,7 @@
     header.outerHTML = `<header class="site-header"><div class="container nav">
       <a class="brand" href="index.html" aria-label="${NOME}, página inicial">
         <img class="brand-img" src="assets/images/logo.png" alt="${NOME}">
-        <span class="brand-fallback" hidden><b>G</b><span>GÊNESIS HOUSE</span></span>
+        <span class="brand-fallback" hidden><b>G</b><span>MIXZONE HOUSE</span></span>
       </a>
       <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">${ICON.menu}</button>
       <nav aria-label="Principal"><ul class="nav-links" id="menu">${links.map(([h,t]) => `<li><a href="${h}"${ativa(h)}>${t}</a></li>`).join("")}</ul></nav>
@@ -51,7 +51,7 @@
           <div class="socials">
             <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram da ${NOME}">${ICON.instagram}</a>
             <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook da ${NOME}">${ICON.facebook}</a>
-            <a href="${waLink("Olá! Gostaria de falar com a Gênesis House.")}" target="_blank" rel="noopener" aria-label="WhatsApp da ${NOME}">${ICON.whatsapp}</a>
+            <a href="${waLink("Olá! Gostaria de falar com a MixZone House.")}" target="_blank" rel="noopener" aria-label="WhatsApp da ${NOME}">${ICON.whatsapp}</a>
           </div></div>
         <div><h3>Navegar</h3><ul class="footer-links">${links.map(([h,t]) => `<li><a href="${h}">${t}</a></li>`).join("")}</ul></div>
         <div><h3>Contacto</h3><ul class="footer-links"><li>Luanda, Angola</li><li>Seg a Sáb, 9h às 18h</li><li><a href="${waLink("Olá!")}" target="_blank" rel="noopener">Falar no WhatsApp</a></li></ul></div>
@@ -64,7 +64,7 @@
   const fab = document.createElement("div");
   fab.className = "fab-wrap";
   fab.innerHTML = `<button class="fab fab-top" aria-label="Voltar ao topo">${ICON.arrowUp}</button>
-    <a class="fab fab-wa" href="${waLink("Olá! Gostaria de mais informações sobre a Gênesis House.")}" target="_blank" rel="noopener" aria-label="Falar connosco no WhatsApp">${ICON.whatsapp}</a>`;
+    <a class="fab fab-wa" href="${waLink("Olá! Gostaria de mais informações sobre a MixZone House.")}" target="_blank" rel="noopener" aria-label="Falar connosco no WhatsApp">${ICON.whatsapp}</a>`;
   document.body.appendChild(fab);
   const topo = fab.querySelector(".fab-top");
   topo.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
@@ -96,7 +96,7 @@
     const img = e.target;
     if (img.tagName !== "IMG" || img.classList.contains("brand-img") || img.dataset.fb) return;
     img.dataset.fb = "1";
-    img.src = placeholder(img.dataset.nome || img.alt || "Gênesis House");
+    img.src = placeholder(img.dataset.nome || img.alt || "MixZone House");
   }, true);
 
   // Formulário de contacto: valida e envia a mensagem por WhatsApp
