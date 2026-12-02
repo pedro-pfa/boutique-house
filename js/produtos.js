@@ -99,7 +99,7 @@
     if (!p) {
       det.innerHTML = `<div class="empty"><h1>Produto não encontrado</h1><p>Este produto não existe ou foi removido.</p><a class="btn btn-gold" href="produtos.html">Ver todos os produtos</a></div>`;
     } else {
-      document.title = `${p.nome} | Gênesis House`;
+      document.title = `${p.nome} | MixZone House`;
       const meta = $('meta[name="description"]'); if (meta) meta.content = p.descricao;
       const sel = { img: 0, cor: p.cores[0], tam: p.tamanhos[0] };
       det.innerHTML = `
