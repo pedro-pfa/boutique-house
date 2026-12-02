@@ -1,7 +1,7 @@
 /* Gênesis House: header/footer, menu, scroll, botões flutuantes, formulário, fallbacks de imagem */
 (function () {
-  const WHATS = "244935482193"; // TROCA pelo número real, com indicativo e sem "+"
-  const NOME = "Gênesis House";
+  const WHATS = "244930488796"; // TROCA pelo número real, com indicativo e sem "+"
+  const NOME = "MixZone House";
 
   const S = (d, extra = "") => `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ${extra}>${d}</svg>`;
   const ICON = {
