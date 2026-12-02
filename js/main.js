@@ -88,7 +88,7 @@
   // Fallback de imagens: placeholder SVG elegante com o nome do produto
   const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   function placeholder(nome) {
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800"><rect width="800" height="800" fill="#EFE9DD"/><rect x="40" y="40" width="720" height="720" rx="24" fill="none" stroke="#B8860B" stroke-width="2"/><text x="400" y="360" text-anchor="middle" font-family="Georgia,serif" font-size="150" fill="#B8860B">G</text><text x="400" y="450" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#1A1A2E">${esc(nome)}</text><text x="400" y="500" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" letter-spacing="6" fill="#4A4A5E">GÊNESIS HOUSE</text></svg>`;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800"><rect width="800" height="800" fill="#EFE9DD"/><rect x="40" y="40" width="720" height="720" rx="24" fill="none" stroke="#B8860B" stroke-width="2"/><text x="400" y="360" text-anchor="middle" font-family="Georgia,serif" font-size="150" fill="#B8860B">G</text><text x="400" y="450" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#1A1A2E">${esc(nome)}</text><text x="400" y="500" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" letter-spacing="6" fill="#4A4A5E">MIXZONE HOUSE</text></svg>`;
     return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
   }
   window.GH.placeholder = placeholder;
